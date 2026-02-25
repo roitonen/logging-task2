@@ -1,0 +1,31 @@
+{
+  "name": "logging-task2",
+  "version": "1.0.0",
+  "description": "Express-based REST API implementing an in-memory tally counter with endpoints to read, increase, and reset the count. Includes structured logging with Winston for main events, HTTP routes, and counter operations, writing logs to console and files.",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "dev": "node src/main.js",
+    "test": "NODE_ENV=test mocha test/logger.test.js test/counter.test.js test/routes.test.js --reporter spec"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/roitonen/logging-task2.git"
+  },
+  "keywords": [ ],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/roitonen/logging-task2/issues"
+  },
+  "homepage": "https://github.com/roitonen/logging-task2#readme",
+  "dependencies": {
+    "express": "^4.18.2",
+    "winston": "^3.11.0"
+  },
+  "devDependencies": {
+    "chai": "^6.2.2",
+    "mocha": "^11.7.5",
+    "supertest": "^7.2.2"
+  }
+}
